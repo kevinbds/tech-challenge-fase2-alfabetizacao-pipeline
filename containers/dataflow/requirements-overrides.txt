@@ -8,4 +8,4 @@ pip==26.2.1
 pyasn1==0.6.4
 pyOpenSSL==26.4.0
 setuptools==84.0.0
-sqlparse==0.6.0
+sqlparse==0.6.1
